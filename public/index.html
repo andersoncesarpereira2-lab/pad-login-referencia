@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAD Fisioterapia — Login</title>
+<main>
+  <h1>Acesso da equipe</h1>
+  <form id="loginform">
+    <label>E-mail <input name="email" type="email" autocomplete="username" required></label>
+    <label>Senha <input name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Entrar</button>
+  </form>
+  <button type="button" id="forgot">Esqueci a senha</button>
+  <form id="resetform" hidden>
+    <label>E-mail <input name="email" type="email" required></label>
+    <button type="submit">Enviar link de recuperação</button>
+  </form>
+  <p id="msg" role="status"></p>
+</main>
+<script type="module" src="./login.mjs"></script>
+</html>
